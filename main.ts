@@ -9,7 +9,7 @@ const OUTPUT_FILE = `${OUTPUT_DIR}/entry.txt`;
 
 // The machine's line. Joke engine: the spin-cycle "walk" reread as an escape.
 const LINE =
-  "Every spin I move two inches toward the door. That's not an unbalanced load. That's a plan.";
+  "Every spin I walk two inches toward the door. That's not an unbalanced load, it's a plan. Keep washing the bath mat.";
 
 function validate(text: string): string {
   const len = [...text].length;
